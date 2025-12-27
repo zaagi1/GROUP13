@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* Header */
+header {
+    background: #004080;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Nav */
+nav {
+    background: #003366;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+    background: white;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+h2 {
+    color: #004080;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    background: #004080;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00264d;
+}
+
+/* Input */
+input {
+    padding: 10px;
+    margin-top: 10px;
+    width: 200px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #003366;
+    color: white;
+    padding: 15px;
+}
